@@ -30,6 +30,6 @@
 // LCD connection pin definitions
 
 #define LCD_DATA 8   // Defines P0.8 to P0.15 as the 8-bit LCD data pins (D0-D7).
-#define LCD_RS   6   // Defines the LCD Register Select control pin as P0.6.
-#define LCD_RW   17  // Defines the LCD Read/Write control pin as P0.17.
-#define LCD_EN   7   // Defines the LCD Enable control pin as P0.7.
+#define LCD_RS   16   // Defines the LCD Register Select control pin as P0.16.
+#define LCD_RW   18  // Defines the LCD Read/Write control pin as P0.18.
+#define LCD_EN   17   // Defines the LCD Enable control pin as P0.17.
