@@ -190,7 +190,7 @@ SmartLab-Guardian/
 
 ### 10.2 Proteus Simulation
 
-![Proteus Simulation](images/proteus.png)
+![Proteus Simulation](proteus.png)
 
 ### 10.3 RTC Display
 
