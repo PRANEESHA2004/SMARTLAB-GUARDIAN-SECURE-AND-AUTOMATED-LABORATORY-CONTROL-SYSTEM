@@ -1,4 +1,5 @@
 **SmartLab Guardian: Secure and Automated Laboratory Control System**
+
 **1. Project Overview**
 SmartLab Guardian is an embedded systems project developed using the
 LPC2148 ARM7 microcontroller. The system provides secure laboratory
