@@ -1,5 +1,5 @@
 **SmartLab Guardian: Secure and Automated Laboratory Control System**
-1. Project Overview
+**1. Project Overview**
 SmartLab Guardian is an embedded systems project developed using the
 LPC2148 ARM7 microcontroller. The system provides secure laboratory
 access through password authentication, monitors laboratory operating
@@ -11,7 +11,7 @@ configuration menu. The TSOP1738 IR receiver receives signals from the
 TV remote, and the controller decodes the RC5 commands to operate two
 device outputs. A 16×2 LCD displays system messages, while external
 interrupts provide quick access to RTC editing and emergency handling.
-2. Objectives
+**2. Objectives**
 - Provide password-based laboratory access.
 - Monitor laboratory operating hours using the RTC.
 - Display whether the laboratory is open or closed.
@@ -20,7 +20,7 @@ interrupts provide quick access to RTC editing and emergency handling.
 - Allow laboratory opening and closing time configuration.
 - Provide emergency handling using an external interrupt.
 - Display system status and messages on an LCD.
-3. Hardware Requirements
+**3. Hardware Requirements**
 - LPC2148 ARM7 Microcontroller
 - 16×2 LCD Display
 - 4×4 Matrix Keypad
@@ -33,12 +33,12 @@ interrupts provide quick access to RTC editing and emergency handling.
 - Buzzer
 - Connecting Wires
 - Power Supply
-4. Software Requirements
+**4. Software Requirements**
 - Embedded C
 - Keil µVision IDE / Keil C Compiler
 - Flash Magic
 - Proteus Design Suite (for simulation)
-5. Pin Configuration
+**5. Pin Configuration**
 The following table lists pin assignments identifiable from the uploaded
 source-code definitions.
 
@@ -84,7 +84,7 @@ separate GPIO connections for its time/date registers.
 10. When EINT1 is triggered, the Emergency switch activates the
     emergency routine, switches the device outputs OFF, operates the
     buzzer indication, and displays an emergency message.
-7. Features
+**7. Features**
 - Password-based laboratory access.
 - RTC-based laboratory scheduling.
 - LCD display for time and laboratory status.
@@ -96,7 +96,7 @@ separate GPIO connections for its time/date registers.
 - EINT0-based RTC editing/menu access.
 - EINT1-based emergency handling.
 - Buzzer-based emergency indication.
-8. Project Modules
+**8. Project Modules**
   File                                Description
   smartLabGuardian.c                Main application, password
 verification, lab-time checking,
@@ -137,7 +137,7 @@ menu
   defines.h                         GPIO bit and byte manipulation
 macros
 types.h                           User-defined data type definitions
-9. How to Run
+**9. How to Run**
 1. Connect the LPC2148 and external components according to the
    verified circuit connections.
 2. Open the project in Keil µVision.
@@ -165,13 +165,13 @@ To display an image directly in the GitHub README, use Markdown image
 syntax, for example:
 
 ![SmartLab Guardian Block Diagram](images/block_diagram.png)
-11. Applications
+**11. Applications**
 - Educational laboratory access control.
 - Research laboratory equipment supervision.
 - Embedded-system training laboratories.
 - Time-restricted equipment operation.
 - Laboratory safety and emergency indication.
-12. Future Enhancements
+**12. Future Enhancements**
 - Store passwords and laboratory timings in non-volatile memory.
 - Add multiple user authentication levels.
 - Add access and activity logging.
@@ -179,15 +179,15 @@ syntax, for example:
 - Add wireless or IoT-based monitoring.
 - Add fault detection and notification.
 - Improve scheduling for different days and holidays.
-13. Conclusion
+**13. Conclusion**
 SmartLab Guardian demonstrates the use of the LPC2148 ARM7
 microcontroller in a secure and automated laboratory control
 application. By integrating keypad-based password authentication,
 RTC-based scheduling, RC5 infrared remote control, LCD interfacing, and
 external interrupt handling, the system provides a practical approach to
 laboratory access management and equipment supervision.
-
-Technologies Used: Embedded C | ARM7 LPC2148 | Keil µVision |
+**
+Technologies Used: **Embedded C | ARM7 LPC2148 | Keil µVision |
 Proteus | RTC | Keypad | LCD | TSOP1738 / RC5
 
 Interrupt Mapping: EINT0 -- RTC Edit | EINT1 -- Emergency
