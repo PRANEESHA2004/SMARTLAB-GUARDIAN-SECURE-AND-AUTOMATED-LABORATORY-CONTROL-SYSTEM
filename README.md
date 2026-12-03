@@ -186,7 +186,7 @@ SmartLab-Guardian/
 
 ### 10.1 System Block Diagram
 
-![SmartLab Guardian Block Diagram](images/block_diagram.png)
+![SmartLab Guardian Block Diagram](images/smart_lab_blockdiagram.png)
 
 ### 10.2 Proteus Simulation
 
