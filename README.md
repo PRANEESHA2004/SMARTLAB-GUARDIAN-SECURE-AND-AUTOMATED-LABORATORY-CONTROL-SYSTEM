@@ -194,7 +194,7 @@ SmartLab-Guardian/
 
 ### 10.3 RTC Display
 
-![RTC Display](images/WhatsApp Image 2026-12-03 at 10.10.33 PM.jpg)
+![RTC Display](images/rtc_display.jpg)
 
 ### 10.4 Password Authentication
 
