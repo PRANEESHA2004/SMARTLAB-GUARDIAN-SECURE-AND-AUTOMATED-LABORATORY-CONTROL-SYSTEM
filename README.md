@@ -190,7 +190,7 @@ SmartLab-Guardian/
 
 **1. Enter Password**
 
-![Enter Password](images/enter_pwd.jpeg)
+![Enter Password](enter_pwd.jpeg)
 
 **2. Correct Password**
 
