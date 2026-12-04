@@ -51,9 +51,9 @@ The following table lists the pin assignments identified from the project source
 | Peripheral | LPC2148 Pin | Function |
 |---|---|---|
 | LCD Data Lines | P0.8–P0.15 | D0–D7 |
-| LCD RS | P0.6 | Register Select |
-| LCD RW | P0.17 | Read/Write |
-| LCD EN | P0.7 | Enable |
+| LCD RS | P0.16 | Register Select |
+| LCD RW | P0.18 | Read/Write |
+| LCD EN | P0.17 | Enable |
 | TSOP1738 | P0.20 | IR Input |
 | RTC Edit Switch | P0.1 (EINT0) | RTC/Menu Interrupt |
 | Emergency Switch | P0.3 (EINT1) | Emergency Interrupt |
@@ -61,16 +61,6 @@ The following table lists the pin assignments identified from the project source
 | Device 2 | P0.7 | Device 2 Output |
 | Buzzer | P0.5 | Buzzer Output |
 | RTC | Internal RTC | Time and Date |
-
-**Important: Pin Conflict Warning**
-
-P0.6 and P0.7 are assigned to both LCD control signals and device outputs in the current definitions. These assignments conflict.
-
-Resolve the pin mapping in the source code and hardware circuit before operation. Do not use the conflicting assignments simultaneously.
-
-The keypad row and column connections are defined in `kpm_defines.h`. Refer to that file for the exact keypad pin configuration.
-
-The LPC2148 contains an internal RTC peripheral, so separate GPIO connections are not required for its time and date registers.
 
 ## 6. Working Principle
 
