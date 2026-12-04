@@ -184,11 +184,11 @@ SmartLab-Guardian/
 
 ### 10.3 RTC Display
 
-![RTC Display](images/display_rtc.jpeg)
+![RTC Display](rtc_display.jpeg)
 
 ### 10.4 Password Authentication
 
-![Password Authentication](password_display.jpeg)
+![Password Authentication](display_rtc.jpeg)
 
 ### 10.5 IR Remote Device Control
 
