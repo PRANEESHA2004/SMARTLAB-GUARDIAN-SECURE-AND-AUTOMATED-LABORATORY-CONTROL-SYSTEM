@@ -210,7 +210,21 @@ SmartLab-Guardian/
 
 ### 10.5 IR Remote Device Control
 
-![IR Remote Device Control](images/ir_device_control.jpg)
+**1. Device 1 – OFF**
+
+![Device 1 OFF](D1_off.jpeg)
+
+**2. Device 1 – ON**
+
+![Device 1 ON](D1_on.jpeg)
+
+**3. Device 2 – OFF**
+
+![Device 2 OFF](D2_off.jpeg)
+
+**4. Device 2 – ON**
+
+![Device 2 ON](D2_on.jpeg)
 
 ### 10.6 RTC Edit Menu
 
