@@ -176,69 +176,69 @@ SmartLab-Guardian/
 
 ### 10.1 System Block Diagram
 
-![SmartLab Guardian Block Diagram](smart_lab_blockdiagram.png)
+![SmartLab Guardian Block Diagram](images/smart_lab_blockdiagram.png)
 
 ### 10.2 Proteus Simulation
 
-![Proteus Simulation](proteus.png)
+![Proteus Simulation](images/proteus.png)
 
 ### 10.3 RTC Display
 
-![RTC Display](rtc_display.jpeg)
+![RTC Display](images/rtc_display.jpeg)
 
 ### 10.4 Password Authentication
 
 **1. Enter Password**
 
-![Enter Password](enter_pwd.jpeg)
+![Enter Password](images/enter_pwd.jpeg)
 
 **2. Correct Password**
 
-![Correct Password](correct_pwd.jpeg)
+![Correct Password](images/correct_pwd.jpeg)
 
 **3. Lab Access Granted**
 
-![Lab Access Granted](lab_access_granted.jpeg)
+![Lab Access Granted](images/lab_access_granted.jpeg)
 
 **4. Wrong Password**
 
-![Wrong Password](wrong_pwd.jpeg)
+![Wrong Password](images/wrong_pwd.jpeg)
 
 **5. Lab Access Denied**
 
-![Lab Access Denied](lab_access_denied.jpeg)
+![Lab Access Denied](images/lab_access_denied.jpeg)
 
 ### 10.5 IR Remote Device Control
 
 **1. Device 1 – OFF**
 
-![Device 1 OFF](D1_off.jpeg)
+![Device 1 OFF](images/D1_off.jpeg)
 
 **2. Device 1 – ON**
 
-![Device 1 ON](D1_on.jpeg)
+![Device 1 ON](images/D1_on.jpeg)
 
 **3. Device 2 – OFF**
 
-![Device 2 OFF](D2_off.jpeg)
+![Device 2 OFF](images/D2_off.jpeg)
 
 **4. Device 2 – ON**
 
-![Device 2 ON](D2_on.jpeg)
+![Device 2 ON](images/D2_on.jpeg)
 
 ### 10.6 RTC Edit Menu
 
 **1. RTC and Device Configuration Menu**
 
-![RTC and Device Configuration Menu](interrupt0_rtc.jpeg)
+![RTC and Device Configuration Menu](images/interrupt0_rtc.jpeg)
 
 **2. RTC Date and Time Configuration**
 
-![RTC Date and Time Configuration](rtc_edit.jpeg)
+![RTC Date and Time Configuration](images/rtc_edit.jpeg)
 
 **3. Device Opening and Closing Time Configuration**
 
-![Device Opening and Closing Time Configuration](device_edit.jpeg)
+![Device Opening and Closing Time Configuration](images/device_edit.jpeg)
 
 ### 10.7 Emergency Operation
 
