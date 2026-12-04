@@ -194,19 +194,19 @@ SmartLab-Guardian/
 
 **2. Correct Password**
 
-![Correct Password](images/correct_pwd.jpeg)
+![Correct Password](correct_pwd.jpeg)
 
 **3. Lab Access Granted**
 
-![Lab Access Granted](images/lab_access_granted.jpeg)
+![Lab Access Granted](lab_access_granted.jpeg)
 
 **4. Wrong Password**
 
-![Wrong Password](images/wrong_pwd.jpeg)
+![Wrong Password](wrong_pwd.jpeg)
 
 **5. Lab Access Denied**
 
-![Lab Access Denied](images/lab_access_denied.jpeg)
+![Lab Access Denied](lab_access_denied.jpeg)
 
 ### 10.5 IR Remote Device Control
 
