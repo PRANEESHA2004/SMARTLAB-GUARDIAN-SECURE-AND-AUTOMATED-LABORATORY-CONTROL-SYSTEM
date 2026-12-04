@@ -228,7 +228,17 @@ SmartLab-Guardian/
 
 ### 10.6 RTC Edit Menu
 
-![RTC Edit Menu](images/rtc_edit.jpg)
+**1. RTC and Device Configuration Menu**
+
+![RTC and Device Configuration Menu](images/interrupt0_rtc.jpeg)
+
+**2. RTC Date and Time Configuration**
+
+![RTC Date and Time Configuration](images/rtc_edit.jpeg)
+
+**3. Device Opening and Closing Time Configuration**
+
+![Device Opening and Closing Time Configuration](images/device_edit.jpeg)
 
 ### 10.7 Emergency Operation
 
