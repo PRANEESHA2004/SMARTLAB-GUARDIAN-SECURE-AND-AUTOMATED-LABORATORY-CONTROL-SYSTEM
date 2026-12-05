@@ -242,7 +242,7 @@ SmartLab-Guardian/
 
 ### 10.7 Emergency Operation
 
-![Emergency Operation](images/emergency.jpg)
+![Emergency Operation](images/emergency.jpeg)
 
 *Note: Replace the image paths with the actual filenames and folder locations in your repository. Images will appear only after the corresponding files are uploaded.*
 
