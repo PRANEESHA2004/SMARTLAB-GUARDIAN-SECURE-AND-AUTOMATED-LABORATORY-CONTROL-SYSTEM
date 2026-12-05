@@ -180,9 +180,6 @@ SmartLab-Guardian/
 
 ### 10.2 System Flowchart
 
-The following flowchart illustrates the working
-of the SmartLab Guardian system.
-
 ![System Flowchart](images/SmartLab_Flowchart.png)
 
 ### 10.3 Proteus Simulation
