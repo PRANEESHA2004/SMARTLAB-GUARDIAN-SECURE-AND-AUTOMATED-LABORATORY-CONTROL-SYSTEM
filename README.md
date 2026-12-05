@@ -178,15 +178,22 @@ SmartLab-Guardian/
 
 ![SmartLab Guardian Block Diagram](images/smart_lab_blockdiagram.png)
 
-### 10.2 Proteus Simulation
+### 10.2 System Flowchart
+
+The following flowchart illustrates the working
+of the SmartLab Guardian system.
+
+![System Flowchart](images/SmartLab_Flowchart.png)
+
+### 10.3 Proteus Simulation
 
 ![Proteus Simulation](images/proteus.png)
 
-### 10.3 RTC Display
+### 10.4 RTC Display
 
 ![RTC Display](images/rtc_display.jpeg)
 
-### 10.4 Password Authentication
+### 10.5 Password Authentication
 
 **1. Enter Password**
 
@@ -208,7 +215,7 @@ SmartLab-Guardian/
 
 ![Lab Access Denied](images/lab_access_denied.jpeg)
 
-### 10.5 IR Remote Device Control
+### 10.6 IR Remote Device Control
 
 **1. Device 1 – OFF**
 
@@ -226,7 +233,7 @@ SmartLab-Guardian/
 
 ![Device 2 ON](images/D2_on.jpeg)
 
-### 10.6 RTC Edit Menu
+### 10.7 RTC Edit Menu
 
 **1. RTC and Device Configuration Menu**
 
@@ -240,7 +247,7 @@ SmartLab-Guardian/
 
 ![Device Opening and Closing Time Configuration](images/device_edit.jpeg)
 
-### 10.7 Emergency Operation
+### 10.8 Emergency Operation
 
 ![Emergency Operation](images/emergency.jpeg)
 
