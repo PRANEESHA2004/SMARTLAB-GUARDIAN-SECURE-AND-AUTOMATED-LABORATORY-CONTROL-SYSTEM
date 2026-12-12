@@ -54,6 +54,7 @@ The following table lists the pin assignments identified from the project source
 | LCD RS | P0.16 | Register Select |
 | LCD RW | P0.18 | Read/Write |
 | LCD EN | P0.17 | Enable |
+| KPM | P1.24 | Keypad |
 | TSOP1738 | P0.20 | IR Input |
 | RTC Edit Switch | P0.1 (EINT0) | RTC/Menu Interrupt |
 | Emergency Switch | P0.3 (EINT1) | Emergency Interrupt |
